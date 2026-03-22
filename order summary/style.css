@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #E0E8FF;
+  font-family: 'Red Hat Display', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.decoration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+
+.decoration img {
+    width: 100%;
+}
+
+.card {
+  width: 450px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 40px 40px -20px #0D30BD27;
+  position: relative;
+  z-index: 1;
+}
+
+.hero {
+  width: 100%;
+  height: 220px;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 48px;
+  text-align: center;
+}
+
+.content h1 {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1F2E55;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 16px;
+  color: #717FA6;
+  font-weight: 400;
+  line-height: 26px;
+  margin-bottom: 22px;
+}
+
+.detail-box {
+  display: flex;
+  align-items: center;
+  background-color: #F7F9FF;
+  border-radius: 11px;
+  padding: 25px;
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.detail-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 14px;
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-info strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 900;
+  color: #1F2E55;
+}
+
+.detail-info span {
+  font-size: 16px;
+  color: #717FA6;
+  font-weight: 400;
+}
+
+.change {
+  font-size: 14px;
+  font-weight: 700;
+  color: #382AE1;
+  direction: underline;
+}
+
+
+.btn-pay {
+  display: block;
+  width: 100%;
+  height: 50px;
+  padding: 15px;
+  margin-bottom: 14px;
+  background: #382AE1;
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-size: 15px;
+  font-weight: 900;
+  box-shadow: 0px 20px 20px 0px #382AE131;
+}
+
+
+.btn-cancel {
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 15px;
+  font-weight: 900;
+  color: #717FA6;
+}
